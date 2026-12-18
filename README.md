@@ -5,8 +5,8 @@ Academic homepage: **https://zhanxch.github.io/**.
 ## 内容说明
 
 - 个人资料由本人提供：Xiangcheng Zhan，哈尔滨工业大学（深圳）计算机博士在读，zhanxch@foxmail.com；研究方向为具身智能的递归自我改进（RSI）：在物理世界中从经验学习。
-- DEWO 的标题、五位作者与简介由本人提供，状态为 **arXiv 2026**（arXiv:2609.37398），附 arXiv 与 PDF 链接。
-- RefCompiler（Zhan\*、Chen\*，共同一作）仅标注 **Preprint**：不写任何双盲审稿会议名称，也不链接代码仓库（仓库为私有）。
+- DEWO 的标题、五位作者与简介由本人提供，状态统一标注为 **Preprint 2026**（arXiv:2609.37398），附 arXiv 与 PDF 链接。
+- RefCompiler（Zhan\*、Chen\*，共同一作）统一标注为 **Preprint 2026**：不写任何双盲审稿会议名称，也不链接代码仓库（仓库为私有）。
 - ROT 的标题、EMNLP 2026 Oral 和三位作者顺序由本人提供；附 ACL Anthology 官方页面（2026.emnlp-main.1442）、PDF、arXiv（2610.06056）与第一作者的代码仓库 Rooselyn/ROT。
 - 牙菌斑工作来自 [HKU Scholars Hub](https://hub.hku.hk/handle/10722/359253)，按 Journal of Clinical Periodontology 52(S28) 的 Conference contribution 展示，放在 Earlier work。
 - Projects：
