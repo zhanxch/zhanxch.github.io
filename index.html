@@ -3,341 +3,363 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fbf8f1">
-  <meta name="description" content="Xiangcheng Zhan, Ph.D. student at Harbin Institute of Technology, Shenzhen. Recursive self-improvement for embodied intelligence: learning from experience in the physical world.">
-  <meta property="og:title" content="Xiangcheng Zhan — Research">
+  <meta name="theme-color" content="#eef0ef">
+  <meta name="description" content="Xiangcheng Zhan, Ph.D. student in Computer Science at Harbin Institute of Technology, Shenzhen. Recursive self-improvement for embodied intelligence: learning from experience in the physical world.">
+  <meta property="og:title" content="Xiangcheng Zhan">
   <meta property="og:description" content="How models understand the world, and revise that understanding through interaction.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zhanxch.github.io/">
-  <title>Xiangcheng Zhan — Research</title>
+  <meta property="og:image" content="https://zhanxch.github.io/assets/profile-avatar.png">
+  <title>Xiangcheng Zhan</title>
   <link rel="canonical" href="https://zhanxch.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/profile-avatar.png">
   <link rel="preload" href="assets/fonts/newsreader-medium.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="preload" href="assets/fonts/dm-sans-regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add('js')</script>
   <script src="site.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href="#about" aria-label="Xiangcheng Zhan, back to top">
-        <img src="assets/profile-avatar.png" alt="" width="500" height="500">
-        <span>Xiangcheng Zhan</span>
-      </a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#about" aria-current="location">About</a>
-        <a href="#interests">Focus</a>
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a class="nav-cta" href="mailto:zhanxch@foxmail.com">Say hello</a>
-      </nav>
-    </div>
+  <header class="topnav">
+    <nav class="topnav-in" aria-label="Sections">
+      <a href="#about" aria-current="location">About Me</a>
+      <a href="#focus">Research Focus</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+    </nav>
   </header>
 
-  <main id="main">
-    <section class="wrap hero" id="about" aria-labelledby="name">
-      <div class="hero-backdrop" aria-hidden="true"><img src="assets/savanna-watercolor.webp" alt="" width="1905" height="825"></div>
-      <div class="hero-text">
-        <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span>Ph.D. student · HIT Shenzhen</p>
-        <h1 id="name" class="reveal"><span>Xiangcheng</span><span class="surname">Zhan</span></h1>
-        <p class="hero-line reveal">How models understand the world—and revise that understanding through interaction.</p>
-        <p class="hero-bio reveal">I’m a Ph.D. student in Computer Science at <a class="link" href="https://en.hitsz.edu.cn/">Harbin Institute of Technology, Shenzhen</a>. I’m interested in <strong>recursive self-improvement (RSI)</strong> for <strong>embodied intelligence</strong>: learning from experience in the <strong>physical world</strong>.</p>
-        <div class="hero-actions reveal">
-          <a class="btn btn-primary" href="mailto:zhanxch@foxmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>zhanxch@foxmail.com</a>
-          <a class="btn btn-ghost" href="https://github.com/zhanxch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2.5m12 5v-3.3a2.9 2.9 0 0 0-.8-2.2c2.7-.3 5.5-1.3 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.5 2.3 5.5 2.6 5.5 2.6a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9c0 4.6 2.8 5.7 5.5 6a2.9 2.9 0 0 0-.8 2.2V21"/></svg>GitHub</a>
-          <span class="hero-place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>Shenzhen, China</span>
-        </div>
+  <div class="page">
+    <!-- ── Profile sidebar ── -->
+    <aside class="profile" aria-label="Profile">
+      <img class="avatar" src="assets/profile-avatar.png" alt="Z monogram of Xiangcheng Zhan" width="500" height="500">
+      <div class="p-info">
+        <h1 class="p-name">Xiangcheng Zhan</h1>
+        <p class="p-role">Ph.D. student, Computer Science<br><a href="https://en.hitsz.edu.cn/">Harbin Institute of Technology, Shenzhen</a></p>
+        <p class="p-mail">
+          <a href="mailto:zhanxch@foxmail.com">zhanxch [at] foxmail.com</a>
+          <button class="copy" type="button" data-copy="zhanxch@foxmail.com" aria-label="Copy email address" hidden>
+            <svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5"/><path d="M15.5 8.5V6a2.5 2.5 0 0 0-2.5-2.5H6A2.5 2.5 0 0 0 3.5 6v7A2.5 2.5 0 0 0 6 15.5h2.5"/></svg>
+            <svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+            <span class="copy-tip" role="status" aria-live="polite"></span>
+          </button>
+        </p>
+        <ul class="p-icons">
+          <li><a class="icon-btn" href="mailto:zhanxch@foxmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="solid" d="M4.5 5h15A2.5 2.5 0 0 1 22 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 16.5v-9A2.5 2.5 0 0 1 4.5 5Zm.3 2.2 7.2 5.3 7.2-5.3"/></svg></a></li>
+          <li><a class="icon-btn" href="https://github.com/zhanxch" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="solid-fill" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.5 9.5 0 0 1 12 6.84a9.5 9.5 0 0 1 2.5.34c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></a></li>
+          <li><a class="icon-btn" href="https://en.hitsz.edu.cn/" aria-label="Harbin Institute of Technology, Shenzhen" title="HIT Shenzhen"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="solid-fill" d="M12 3 1.5 8.5 12 14l8.5-4.45V16h1.5V8.5L12 3Zm-6 9.3v3.9C6 18.3 8.7 20 12 20s6-1.7 6-3.8v-3.9L12 15.4 6 12.3Z"/></svg></a></li>
+        </ul>
       </div>
+      <img class="p-sig" src="assets/signature.png" alt="Handwritten signature of Xiangcheng Zhan" width="1254" height="1254">
+      <p class="p-loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>Shenzhen, China</p>
+    </aside>
 
-      <aside class="hero-aside reveal" aria-label="Signature">
-        <div class="signature-card">
-          <img class="signature" src="assets/signature.png" alt="Handwritten signature of Xiangcheng Zhan" width="1254" height="1254">
-          <div class="signature-meta">
-            <div><b>Currently</b>Recursive self-improvement for physical intelligence</div>
-            <img src="assets/profile-avatar.png" alt="Z monogram" width="500" height="500">
+    <main id="main" tabindex="-1">
+      <!-- ── About ── -->
+      <section id="about" aria-label="About me">
+        <div class="banner card">
+          <span class="arc arc-a" aria-hidden="true"></span>
+          <span class="arc arc-b" aria-hidden="true"></span>
+          <div class="banner-in">
+            <p class="b-hello">Hello, I’m Xiangcheng</p>
+            <p class="b-title">How models understand the world—and revise that understanding through interaction.</p>
+            <p class="b-topics"><span>embodied intelligence</span><span aria-hidden="true">/</span><span>recursive self-improvement</span><span aria-hidden="true">/</span><span>world models</span></p>
           </div>
+          <p class="b-corner b-left" aria-hidden="true">✧&ensp;Learning from experience</p>
+          <p class="b-corner b-right" aria-hidden="true">Ph.D. · HIT Shenzhen</p>
         </div>
-        <div class="stamp" aria-hidden="true">
-          <svg viewBox="0 0 100 100"><defs><path id="ring" d="M50 50m-37 0a37 37 0 1 1 74 0a37 37 0 1 1-74 0"/></defs><text><textPath href="#ring" startOffset="0">Embodied · Multimodal · World models ·</textPath></text></svg>
-          <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="8" fill="currentColor" opacity=".85"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M50 32v-5M50 73v-5M32 50h-5M73 50h-5M37.3 37.3l-3.5-3.5M66.2 66.2l-3.5-3.5M37.3 62.7l-3.5 3.5M66.2 33.8l-3.5 3.5"/></g></svg>
+        <div class="bio">
+          <p>I’m a Ph.D. student in Computer Science at <a class="ul" href="https://en.hitsz.edu.cn/">Harbin Institute of Technology, Shenzhen</a>.</p>
+          <p>I’m interested in <em class="key">recursive self-improvement (RSI)</em> for <em class="key">embodied intelligence</em>: learning from experience in the <em class="key">physical world</em>.</p>
         </div>
-      </aside>
-    </section>
+      </section>
 
+      <!-- ── Research focus ── -->
+      <section id="focus" aria-labelledby="focus-title">
+        <h2 class="sec-title" id="focus-title"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle class="dot" cx="12" cy="12" r="1.2"/></svg>Research Focus</h2>
+        <div class="focus-grid">
+          <article class="focus card">
+            <h3><span class="f-num">01</span>Infrastructure</h3>
+            <p>An agent cannot rewrite itself without a reproducible place to run.</p>
+            <ul class="tag-links">
+              <li><a href="#robouse">RoboUse-RSI</a></li>
+              <li><a href="#studio">visual RSI studio</a></li>
+              <li><a href="#dsh-robotics">dsh-robotics</a></li>
+            </ul>
+          </article>
+          <article class="focus card">
+            <h3><span class="f-num">02</span>Learning</h3>
+            <p>Experience is noisy; the hard part is knowing what to trust.</p>
+            <ul class="tag-links">
+              <li><a href="#dewo">DEWO</a></li>
+              <li><a href="#roboexperience">RoboExperience</a></li>
+              <li><a href="#rot">ROT</a></li>
+            </ul>
+          </article>
+          <article class="focus card">
+            <h3><span class="f-num">03</span>Evaluation</h3>
+            <p>Real gains survive noisy trials; claims about the physical world should be checked, not assumed.</p>
+            <ul class="tag-links">
+              <li><a href="#simplerua">SimpleRUA</a></li>
+              <li><span class="planned">Evolving embodied benchmarks · planned</span></li>
+            </ul>
+          </article>
+        </div>
+        <p class="focus-note"><span aria-hidden="true">↻</span> What passes evaluation becomes the baseline for the next round.</p>
+      </section>
 
-    <section class="wrap section" id="interests" aria-labelledby="interests-title">
-      <header class="section-head reveal">
-        <div><p class="kicker">01 — Focus</p><h2 id="interests-title">Self-improving physical intelligence</h2></div>
-        <p class="section-hook">How embodied intelligence earns its next version.</p>
-      </header>
-      <ol class="themes">
-        <li class="theme reveal">
-          <span class="theme-num">01</span>
-          <svg class="theme-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 22 32 9l24 13z"/><path d="M10 26h44"/><path d="M16 30v18M27 30v18M37 30v18M48 30v18"/><path d="M10 52h44"/><path class="accent" d="M6 57h52"/></svg>
-          <h3>Infrastructure</h3>
-          <p class="theme-hook">An agent cannot rewrite itself without a reproducible place to run.</p>
-          <ul class="theme-work"><li><a href="#projects">RoboUse-RSI <span>soon</span></a></li><li><a href="#studio-title">visual RSI studio</a></li><li><a href="#dsh-title">dsh-robotics</a></li></ul>
-        </li>
-        <li class="theme reveal">
-          <span class="theme-num">02</span>
-          <svg class="theme-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 12 58 24 32 36 6 24z"/><path d="M16 29v11c0 4 7 8 16 8s16-4 16-8V29"/><path class="accent" d="M52 27v14"/><circle class="fill" cx="52" cy="44" r="2.6"/></svg>
-          <h3>Learning</h3>
-          <p class="theme-hook">Experience is noisy; the hard part is knowing what to trust.</p>
-          <ul class="theme-work"><li><a href="#dewo-title">DEWO</a></li><li><a href="#robox-title">RoboExperience</a></li><li><a href="#rot-title">ROT</a></li></ul>
-        </li>
-        <li class="theme reveal">
-          <span class="theme-num">03</span>
-          <svg class="theme-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="34" height="46" rx="4"/><path d="M16 20h18M16 30h18M16 40h10"/><circle class="accent" cx="46" cy="44" r="11"/><path class="accent" d="m40.5 44 4 4 7-7.5"/></svg>
-          <h3>Evaluation</h3>
-          <p class="theme-hook">Real gains survive noisy trials; clever scaffolding has an expiration date.</p>
-          <ul class="theme-work"><li><a href="https://github.com/zhanxch/embodied-infra-half-life">Embodied Infrastructure Half-Life</a></li><li><em class="plan">Evolving embodied benchmarks <span>planned</span></em></li></ul>
-        </li>
-      </ol>
-      <p class="loop-back reveal"><span>What passes evaluation becomes the baseline for the next round.</span></p>
-    </section>
+      <!-- ── Publications ── -->
+      <section id="publications" aria-labelledby="pubs-title">
+        <h2 class="sec-title" id="pubs-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h8.5L19 8v12.5H6z"/><path d="M14 3.5V8.5h5M9 12.5h7M9 16h5"/></svg>Publications</h2>
+        <div class="filters" role="group" aria-label="Filter publications" hidden>
+          <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="embodied" aria-pressed="false">Embodied AI</button>
+          <button type="button" class="filter" data-filter="agents" aria-pressed="false">LLM Agents</button>
+          <button type="button" class="filter" data-filter="multimodal" aria-pressed="false">Multimodal</button>
+          <button type="button" class="filter" data-filter="earlier" aria-pressed="false">Earlier</button>
+        </div>
+        <p class="filter-status" aria-live="polite"></p>
 
-    <section class="wrap section" id="research" aria-labelledby="research-title">
-      <header class="section-head reveal">
-        <div><p class="kicker">02 — Research</p><h2 id="research-title">Selected publications</h2></div>
-        <p>Two current papers and one earlier applied study. Sketches are schematic, not figures from the papers.</p>
-      </header>
-
-      <div class="pubs">
-        <article class="pub reveal" aria-labelledby="dewo-title">
-          <figure class="pub-figure">
-            <span class="tag">DEWO</span>
-            <svg viewBox="0 0 400 300" role="img" aria-label="Sketch: one observation branching into successful and failed imagined futures, both fed back to refine the world model">
-              <rect class="fig-paper" x="34" y="122" width="58" height="46" rx="6"/>
-              <text class="fig-text" x="63" y="149" text-anchor="middle">o_t</text>
-              <path class="fig-line" d="M92 145h38"/>
-              <circle class="fig-paper" cx="160" cy="145" r="28"/>
-              <circle class="fig-fill" cx="160" cy="145" r="5"/>
-              <text class="fig-text" x="160" y="106" text-anchor="middle">WAM</text>
-              <path class="fig-line" d="M188 138c40-10 60-58 112-62"/>
-              <path class="fig-line" d="M188 142c40-4 64-20 112-22"/>
-              <path class="fig-soft" d="M188 150c40 4 64 20 112 22"/>
-              <path class="fig-soft" d="M188 154c40 10 60 58 112 62"/>
-              <g><rect class="fig-paper" x="302" y="62" width="44" height="30" rx="5"/><path class="fig-line" d="m315 77 5 5 11-10"/></g>
-              <g><rect class="fig-paper" x="302" y="106" width="44" height="30" rx="5"/><path class="fig-line" d="m315 121 5 5 11-10"/></g>
-              <g><rect class="fig-paper" x="302" y="158" width="44" height="30" rx="5" stroke-dasharray="3 3"/><path class="fig-soft" d="m318 167 12 12m0-12-12 12" stroke-dasharray="0"/></g>
-              <g><rect class="fig-paper" x="302" y="202" width="44" height="30" rx="5" stroke-dasharray="3 3"/><path class="fig-soft" d="m318 211 12 12m0-12-12 12" stroke-dasharray="0"/></g>
-              <path class="fig-ochre" d="M362 148c22 0 18 108-60 112-70 4-128-20-142-78"/>
-              <path class="fig-ochre" d="m154 190 6-8 6 8"/>
-              <text class="fig-text" x="250" y="276" text-anchor="middle" style="fill:var(--ochre)">experience</text>
-              <text class="fig-text" x="324" y="48" text-anchor="middle">futures</text>
-            </svg>
-          </figure>
-          <div class="pub-body">
-            <div class="pub-meta"><span class="badge badge-venue">ICLR 2027</span><span class="badge badge-review">Under review</span></div>
-            <h3 id="dewo-title"><a href="https://arxiv.org/abs/2609.37398">Direct Experience World-Model Optimization: Learning the World Beyond Action Imitation</a></h3>
-            <p class="authors"><strong>Xiangcheng Zhan</strong>, Zirui Chen, Yicheng Zhao, Ziteng Gao, Shuo Yang</p>
-            <p class="pub-summary">A post-deployment approach for world-action models: learn from both successful and failed visual futures, not just imitated actions, to refine world representations for dexterous manipulation.</p>
-            <div class="pub-foot">
-              <ul class="topics"><li>World-action models</li><li>Dexterous manipulation</li></ul>
-              <div class="pub-links"><a class="link" href="https://arxiv.org/abs/2609.37398">arXiv ↗</a><a class="link" href="https://arxiv.org/pdf/2609.37398">PDF ↗</a></div>
+        <div class="pub-list">
+          <!-- DEWO -->
+          <article class="item card" id="dewo" data-cat="embodied" aria-labelledby="dewo-title">
+            <div class="thumb">
+              <svg viewBox="0 0 200 124" role="img" aria-label="Schematic: an observation passes through a world-action model and branches into successful and failed imagined futures, both fed back as experience">
+                <rect class="t-box" x="14" y="52" width="22" height="20" rx="4"/>
+                <path class="t-ink" d="M36 62h16"/>
+                <circle class="t-box" cx="66" cy="62" r="14"/><circle class="t-fill" cx="66" cy="62" r="3"/>
+                <path class="t-ink" d="M80 58C102 52 108 26 128 26"/>
+                <path class="t-ink" d="M80 60C104 58 110 50 128 50"/>
+                <path class="t-soft" d="M80 64C104 66 110 74 128 74"/>
+                <path class="t-soft" d="M80 66C102 72 108 98 128 98"/>
+                <rect class="t-box" x="128" y="18" width="26" height="16" rx="3"/><path class="t-acc" d="m135 26 3.5 3.5 6.5-7"/>
+                <rect class="t-box" x="128" y="42" width="26" height="16" rx="3"/><path class="t-acc" d="m135 50 3.5 3.5 6.5-7"/>
+                <rect class="t-box t-dash" x="128" y="66" width="26" height="16" rx="3"/><path class="t-warn" d="m137.5 70.5 7 7m0-7-7 7"/>
+                <rect class="t-box t-dash" x="128" y="90" width="26" height="16" rx="3"/><path class="t-warn" d="m137.5 94.5 7 7m0-7-7 7"/>
+                <path class="t-soft" d="M158 26h4v72h-4M158 50h4M158 74h4"/>
+                <path class="t-acc t-dashline" d="M162 62C184 62 186 116 118 116C88 116 68 102 66 80"/>
+                <path class="t-acc" d="m62 85 4-6 4 6"/>
+              </svg>
             </div>
-          </div>
-        </article>
-
-        <article class="pub reveal" aria-labelledby="rot-title">
-          <figure class="pub-figure">
-            <span class="tag">ROT</span>
-            <svg viewBox="0 0 400 300" role="img" aria-label="Sketch: a hidden-state vector rotated towards a contextual vector">
-              <circle cx="130" cy="220" r="150" fill="none" stroke="#e1dac9" stroke-width="1"/>
-              <circle cx="130" cy="220" r="100" fill="none" stroke="#e8e2d3" stroke-width="1"/>
-              <path d="M130 220h230M130 220V40" stroke="#d6cfbd" stroke-width="1"/>
-              <path class="fig-soft" d="M130 220 268 162"/>
-              <circle cx="268" cy="162" r="3.5" fill="#b9b6a5"/>
-              <path class="fig-ochre" d="M130 220 200 82"/>
-              <path class="fig-ochre" d="m192 88 8-6 1 10"/>
-              <path class="fig-line" d="M130 220 232 108" stroke-width="2"/>
-              <circle class="fig-fill" cx="232" cy="108" r="4.5"/>
-              <path class="fig-line" d="M222 177a100 100 0 0 0-23-41" stroke-dasharray="0" />
-              <path class="fig-line" d="m196 141 3-6 6 3"/>
-              <text class="fig-serif" x="278" y="166">h</text>
-              <text class="fig-serif" x="243" y="104">h′</text>
-              <text class="fig-serif" x="190" y="68" style="fill:var(--ochre)">c</text>
-              <text class="fig-text" x="238" y="190">rotate</text>
-              <circle cx="130" cy="220" r="3" fill="#8f8b7a"/>
-            </svg>
-          </figure>
-          <div class="pub-body">
-            <div class="pub-meta"><span class="badge badge-venue">EMNLP 2026</span><span class="badge badge-oral">Oral</span></div>
-            <h3 id="rot-title"><a href="https://aclanthology.org/2026.emnlp-main.1442/">ROT: Rotating Hidden States towards Contextual Vectors for Hallucination Mitigation in LVLMs</a></h3>
-            <p class="authors">Yijing Du, <strong>Xiangcheng Zhan</strong>, Shuo Yang</p>
-            <p class="pub-summary">A training-free method that mitigates hallucinations in large vision–language models by rotating internal hidden states towards contextual vectors.</p>
-            <div class="pub-foot">
-              <ul class="topics"><li>Vision–language models</li><li>Hallucination mitigation</li></ul>
-              <div class="pub-links"><a class="link" href="https://aclanthology.org/2026.emnlp-main.1442/">Paper ↗</a><a class="link" href="https://aclanthology.org/2026.emnlp-main.1442.pdf">PDF ↗</a><a class="link" href="https://arxiv.org/abs/2610.06056">arXiv ↗</a><a class="link" href="https://github.com/Rooselyn/ROT">Code ↗</a></div>
+            <div class="item-body">
+              <h3 id="dewo-title"><a href="https://arxiv.org/abs/2609.37398">Direct Experience World-Model Optimization: Learning the World Beyond Action Imitation</a></h3>
+              <p class="authors"><span class="me">Xiangcheng Zhan</span>, Zirui Chen, Yicheng Zhao, Ziteng Gao, Shuo Yang</p>
+              <p class="summary">A post-deployment approach for world-action models that learns from both successful and failed visual futures—not just imitated actions—to refine world representations for dexterous manipulation.</p>
+              <p class="item-row"><span class="venue">arXiv 2026</span><a class="pill" href="https://arxiv.org/abs/2609.37398">arXiv</a><a class="pill" href="https://arxiv.org/pdf/2609.37398">PDF</a></p>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <p class="subhead reveal">Earlier · applied deep learning</p>
-
-        <article class="pub reveal" aria-labelledby="plaque-title">
-          <figure class="pub-figure">
-            <span class="tag">3D VISION</span>
-            <svg viewBox="0 0 400 300" role="img" aria-label="Sketch: a tooth crown with contour lines and highlighted plaque regions">
-              <g transform="translate(40 8) scale(.8)"><path class="fig-line" d="M128 92c18-22 46-22 72-10 26-12 54-12 72 10 22 28 14 74-4 104-12 20-16 48-26 66-8 14-20 8-22-6-4-24-8-44-20-44s-16 20-20 44c-2 14-14 20-22 6-10-18-14-46-26-66-18-30-26-76-4-104Z"/>
-              <path class="fig-soft" d="M144 104c14-14 36-14 56-4 20-10 42-10 56 4 14 18 10 48-2 68" stroke-dasharray="2 4"/>
-              <path class="fig-soft" d="M160 118c12-8 26-8 40-2 14-6 28-6 40 2 8 12 6 30-2 44" stroke-dasharray="2 4"/>
-              <g class="fig-ochre-fill"><circle cx="152" cy="168" r="4" opacity=".9"/><circle cx="164" cy="178" r="3" opacity=".7"/><circle cx="146" cy="184" r="2.5" opacity=".55"/><circle cx="158" cy="192" r="3.5" opacity=".8"/><circle cx="244" cy="160" r="3" opacity=".7"/><circle cx="254" cy="172" r="4" opacity=".9"/><circle cx="240" cy="178" r="2.5" opacity=".5"/><circle cx="206" cy="128" r="2.5" opacity=".45"/></g>
-              <path class="fig-ochre" d="M262 172h52" stroke-dasharray="1 0"/></g>
-              <text class="fig-text" x="295" y="149">plaque</text>
-              <path d="M70 250h260" stroke="#d6cfbd"/>
-              <path d="M70 246v8M330 246v8" stroke="#d6cfbd"/>
-              <text class="fig-text" x="200" y="270" text-anchor="middle">3D intraoral scan</text>
-            </svg>
-          </figure>
-          <div class="pub-body">
-            <div class="pub-meta"><span class="badge badge-plain">J. Clin. Periodontol. 2025</span><span class="badge badge-plain">Conference contribution</span></div>
-            <h3 id="plaque-title"><a href="https://hub.hku.hk/handle/10722/359253">Deep Learning for Automated Visualization and Measurement of Dental Plaque Using 3D Intraoral Scanning—A Cross-Sectional Study</a></h3>
-            <p class="authors">Jonathan Hok Kan Yeung, <strong>Xiangcheng Zhan</strong>, Tingting Lin, Liangqiong Qu, Melissa Fok, Ke Deng</p>
-            <p class="journal"><em>Journal of Clinical Periodontology</em>, 52 (Supplement 28)</p>
-            <p class="pub-summary">Applying deep learning to 3D intraoral scans to visualize and measure dental plaque automatically.</p>
-            <div class="pub-foot">
-              <ul class="topics"><li>3D vision</li><li>Medical imaging</li></ul>
-              <div class="pub-links"><a class="link" href="https://hub.hku.hk/handle/10722/359253">Record ↗</a><a class="link" href="https://doi.org/10.1111/jcpe.14158">DOI ↗</a></div>
+          <!-- RefCompiler -->
+          <article class="item card" id="refcompiler" data-cat="agents" aria-labelledby="refc-title">
+            <div class="thumb">
+              <svg viewBox="0 0 200 124" role="img" aria-label="Schematic: the language model sees only an opaque handle and writes a declarative spec; a compiler joins the spec with raw data below an isolation boundary to produce an exact chart">
+                <rect class="t-box" x="12" y="18" width="38" height="14" rx="7"/><circle class="t-fill" cx="21" cy="25" r="2"/><path class="t-soft" d="M27 25h16"/>
+                <path class="t-ink" d="M50 25h12"/><path class="t-ink" d="m59 22 3 3-3 3"/>
+                <rect class="t-box" x="64" y="12" width="42" height="26" rx="5"/><path class="t-soft" d="M72 22h26M72 28h18"/>
+                <path class="t-ink" d="M106 25h12"/><path class="t-ink" d="m115 22 3 3-3 3"/>
+                <path class="t-box" d="M121 10h18l6 6v24h-24z"/><path class="t-soft" d="M126 22h14M126 28h10"/>
+                <path class="t-rule t-dash" d="M8 52h184"/>
+                <path class="t-acc t-dashline" d="M31 68V32"/>
+                <rect class="t-box" x="12" y="68" width="38" height="40" rx="3"/>
+                <path class="t-soft" d="M12 78h38M12 88h38M12 98h38M24.7 68v40M37.3 68v40"/>
+                <path class="t-ink" d="M50 89h16"/><path class="t-ink" d="m63 86 3 3-3 3"/>
+                <rect class="t-box t-strong" x="68" y="78" width="40" height="22" rx="5"/><path class="t-soft" d="M77 89h22"/>
+                <path class="t-ink" d="M133 41C133 62 92 60 88 76"/><path class="t-ink" d="m85 73 3 5 3-5"/>
+                <path class="t-ink" d="M108 89h16"/><path class="t-ink" d="m121 86 3 3-3 3"/>
+                <rect class="t-box" x="128" y="66" width="56" height="44" rx="3"/>
+                <path class="t-bars" d="M137 102V90h7v12zM148 102V80h7v22zM159 102V86h7v16zM170 102V75h7v27z"/>
+              </svg>
             </div>
-          </div>
-        </article>
-      </div>
-    </section>
+            <div class="item-body">
+              <h3 id="refc-title">RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents</h3>
+              <p class="authors"><span class="me">Xiangcheng Zhan<sup>*</sup></span>, Zile Chen<sup>*</sup><span class="eq">* Equal contribution</span></p>
+              <p class="summary">A reference-mediated compilation framework (<code>dataref</code>) for tool-augmented LLM agents enabling exact, sandbox-free artifact synthesis (ECharts, Vega-Lite, structured analytical tables) over opaque data handles at constant prompt complexity in row count. Keeps raw tabular payloads out of the token stream behind unguessable handles—achieving <strong>97.9% exact numerical fidelity</strong> with <strong>zero transcription drift</strong>, <strong>up to 99.3% context token savings</strong>, and cell-level prompt injection isolation without container overhead.</p>
+              <p class="item-row"><span class="venue">Preprint</span><span class="pill pill-quiet">LLM agents</span><span class="pill pill-quiet">Language-based isolation</span><span class="pill pill-quiet">Declarative compilation</span></p>
+            </div>
+          </article>
 
-    <section class="wrap section" id="projects" aria-labelledby="projects-title">
-      <header class="section-head reveal">
-        <div><p class="kicker">03 — Projects</p><h2 id="projects-title">Open questions, open code</h2></div>
-        <p>Research questions and software that are not papers. Each repository states its own scope and evidence.</p>
-      </header>
+          <!-- ROT -->
+          <article class="item card" id="rot" data-cat="multimodal" aria-labelledby="rot-title">
+            <div class="thumb">
+              <svg viewBox="0 0 200 124" role="img" aria-label="Schematic: a hidden-state vector h is rotated towards a contextual vector c, giving h prime">
+                <path class="t-guide" d="M120 108A80 80 0 0 0 40 28"/>
+                <path class="t-rule" d="M40 108H186M40 108V10"/>
+                <path class="t-soft t-thick" d="M40 108 130.6 65.7"/>
+                <path class="t-warn" d="M40 108 72.8 17.8"/><path class="t-warn" d="M73.6 24.4 72.8 17.8 67.9 22.4"/>
+                <path class="t-ink t-thick" d="M40 108 106.9 33.7"/><circle class="t-fill" cx="106.9" cy="33.7" r="3"/>
+                <path class="t-acc" d="M103.4 78.4A70 70 0 0 0 86.8 56"/><path class="t-acc" d="M92.7 57.3 86.8 56 88.7 61.7"/>
+                <circle class="t-fill" cx="40" cy="108" r="2.2"/>
+                <text class="t-serif" x="136" y="70">h</text>
+                <text class="t-serif" x="112" y="32">h′</text>
+                <text class="t-serif t-warn-text" x="60" y="20">c</text>
+              </svg>
+            </div>
+            <div class="item-body">
+              <h3 id="rot-title"><a href="https://aclanthology.org/2026.emnlp-main.1442/">ROT: Rotating Hidden States towards Contextual Vectors for Hallucination Mitigation in LVLMs</a></h3>
+              <p class="authors">Yijing Du, <span class="me">Xiangcheng Zhan</span>, Shuo Yang</p>
+              <p class="summary">A training-free method that mitigates hallucinations in large vision–language models by rotating internal hidden states towards contextual vectors.</p>
+              <p class="item-row"><span class="venue">EMNLP 2026</span><span class="pill pill-oral">Oral</span><a class="pill" href="https://aclanthology.org/2026.emnlp-main.1442/">Paper</a><a class="pill" href="https://aclanthology.org/2026.emnlp-main.1442.pdf">PDF</a><a class="pill" href="https://arxiv.org/abs/2610.06056">arXiv</a><a class="pill" href="https://github.com/Rooselyn/ROT">Code</a></p>
+            </div>
+          </article>
 
-      <div class="upcoming reveal">
-        <span class="upcoming-dot" aria-hidden="true"></span>
-        <span class="upcoming-label">Coming soon</span>
-        <strong>RoboUse-RSI</strong>
-        <span class="upcoming-note">In preparation. Details soon.</span>
-      </div>
-
-      <p class="subhead reveal">Research</p>
-      <div class="projects">
-        <article class="project project-featured reveal" aria-labelledby="halflife-title">
-          <div class="project-top"><span class="project-kind">Study · Studio</span><a class="project-repo" href="https://github.com/zhanxch/embodied-infra-half-life">GitHub ↗</a></div>
-          <h3 id="halflife-title"><a href="https://github.com/zhanxch/embodied-infra-half-life">Embodied Infrastructure Half-Life</a></h3>
-          <p>Tools, skills, and harnesses encode assumptions about what a model cannot yet do. Embodied Infrastructure Half-Life asks how the gain from a fixed support configuration, measured over the same model’s basic robot interface on the same tasks and budgets, decays as models improve, and when it has fallen to half.</p>
-          <figure class="halflife" aria-label="Schematic: the gain from fixed support declines across model generations until it reaches half">
-            <svg viewBox="0 0 420 150" aria-hidden="true">
-              <path d="M40 18v104h360" stroke="#d6cfbd" fill="none"/>
-              <path class="fig-soft" d="M40 74h360"/>
-              <path class="fig-line" d="M40 26C120 34 170 54 220 74s110 32 170 38" stroke-width="1.8"/>
-              <circle class="fig-ochre-fill" cx="220" cy="74" r="5"/>
-              <path class="fig-ochre" d="M220 74v48" stroke-dasharray="2 3"/>
-              <circle class="fig-fill" cx="40" cy="26" r="3.5"/>
-              <text class="fig-text" x="46" y="16">gain over basic interface</text>
-              <text class="fig-text" x="400" y="138" text-anchor="end">model generations →</text>
-              <text class="fig-text" x="228" y="66" style="fill:var(--ochre)">½ · half-life</text>
-            </svg>
-          </figure>
-          <div class="project-links"><a class="link" href="https://github.com/zhanxch/embodied-infra-half-life/blob/main/docs/essay.md">Read the essay →</a></div>
-        </article>
-
-        <article class="project reveal" aria-labelledby="robox-title">
-          <div class="project-top"><span class="project-kind">Research prototype</span><a class="project-repo" href="https://github.com/zhanxch/RoboExperience">GitHub ↗</a></div>
-          <h3 id="robox-title"><a href="https://github.com/zhanxch/RoboExperience">RoboExperience</a></h3>
-          <p>Physical experience is expensive to collect and tied to a specific body, scene, and moment, making both forgetting and misplaced recall costly. Experience management governs that lifecycle across a deployment, curating past successes and failures upstream of the short-lived budgeting that context management performs at each step.</p>
-          <figure class="halflife" aria-label="Schematic: experience accumulated across episodes is kept, distilled, or forgotten before anything reaches the context for the current step">
-            <svg viewBox="0 0 420 190" aria-hidden="true">
-              <text class="fig-text" x="24" y="24">experience · across episodes</text>
-              <rect class="fig-paper" x="24" y="36" width="20" height="16" rx="3"/><rect x="48" y="36" width="20" height="16" rx="3" fill="var(--green)"/><rect class="fig-paper" x="72" y="36" width="20" height="16" rx="3"/><rect x="96" y="36" width="20" height="16" rx="3" fill="var(--ochre)"/><rect class="fig-paper" x="120" y="36" width="20" height="16" rx="3"/><rect x="24" y="58" width="20" height="16" rx="3" fill="var(--green)"/><rect class="fig-paper" x="48" y="58" width="20" height="16" rx="3"/><rect class="fig-paper" x="72" y="58" width="20" height="16" rx="3"/><rect class="fig-paper" x="96" y="58" width="20" height="16" rx="3"/><rect x="120" y="58" width="20" height="16" rx="3" fill="var(--green)"/><rect class="fig-paper" x="24" y="80" width="20" height="16" rx="3"/><rect class="fig-paper" x="48" y="80" width="20" height="16" rx="3"/><rect x="72" y="80" width="20" height="16" rx="3" fill="var(--ochre)"/><rect class="fig-paper" x="96" y="80" width="20" height="16" rx="3"/><rect class="fig-paper" x="120" y="80" width="20" height="16" rx="3"/><rect x="24" y="102" width="20" height="16" rx="3" fill="var(--ochre)"/><rect x="48" y="102" width="20" height="16" rx="3" fill="var(--green)"/><rect class="fig-paper" x="72" y="102" width="20" height="16" rx="3"/><rect x="96" y="102" width="20" height="16" rx="3" fill="var(--green)"/><rect class="fig-paper" x="120" y="102" width="20" height="16" rx="3"/>
-              <path class="fig-line" d="M150 80c18 0 22 2 40 2"/>
-              <text class="fig-text" x="242" y="36" text-anchor="middle">manage</text>
-              <rect class="fig-paper" x="196" y="46" width="92" height="74" rx="8"/>
-              <text class="fig-text" x="242" y="70" text-anchor="middle">keep</text>
-              <text class="fig-text" x="242" y="88" text-anchor="middle">distill</text>
-              <text class="fig-text" x="242" y="106" text-anchor="middle" style="opacity:.45;text-decoration:line-through">forget</text>
-              <path class="fig-ochre" d="M290 83h30"/>
-              <rect class="fig-paper" x="324" y="60" width="74" height="46" rx="8"/>
-              <text class="fig-text" x="361" y="80" text-anchor="middle">context</text>
-              <text class="fig-text" x="361" y="95" text-anchor="middle">this step</text>
-              <path class="fig-line" d="M24 150h264" style="opacity:.5"/>
-              <text class="fig-text" x="24" y="168">lifetime of a deployment</text>
-              <path class="fig-ochre" d="M324 150h74" style="opacity:.6"/>
-              <text class="fig-text" x="361" y="168" text-anchor="middle">per-step budget</text>
-            </svg>
-          </figure>
-          <ul class="topics"><li>Experience management</li><li>Embodied agents</li><li>Agent memory</li></ul>
-          <div class="project-links"><a class="link" href="https://github.com/zhanxch/RoboExperience/blob/main/docs/essay.md">Read the essay →</a></div>
-        </article>
-      </div>
-
-      <p class="subhead reveal">Software</p>
-      <div class="software">
-        <article class="tool reveal" aria-labelledby="studio-title">
-          <span class="project-kind">Application · in development</span>
-          <h3 id="studio-title"><a href="https://github.com/zhanxch/visual-RSI-studio">visual RSI studio</a></h3>
-          <p>A complete studio for embodied agents, in the spirit of Antigravity: watch control and cameras live, compare improvement rounds on the Agent RSI Board, register simulators, and keep every run’s data together.</p>
-          <a class="link tool-link" href="https://github.com/zhanxch/visual-RSI-studio/blob/main/docs/essay.md">Why a studio →</a>
-        </article>
-        <article class="tool reveal" aria-labelledby="dsh-title">
-          <span class="project-kind">Plugin</span>
-          <h3 id="dsh-title"><a href="https://github.com/zhanxch/dsh-robotics">dsh-robotics</a></h3>
-          <p>Brings Google DeepMind’s Antigravity Robotics workflows to DeepSeek Harness: a live MuJoCo Studio beside the conversation, with simulation snapshots attached to the next message.</p>
-          <a class="link tool-link" href="https://github.com/zhanxch/dsh-robotics">GitHub ↗</a>
-        </article>
-        <article class="tool reveal" aria-labelledby="dshlinux-title">
-          <span class="project-kind">Desktop build</span>
-          <h3 id="dshlinux-title"><a href="https://github.com/zhanxch/dsh-linux">dsh-linux</a></h3>
-          <p>Community Linux desktop builds of DeepSeek Harness, keeping its conversation interface, modes, plugins, and bundled runtime.</p>
-          <a class="link tool-link" href="https://github.com/zhanxch/dsh-linux/releases">Downloads ↗</a>
-        </article>
-      </div>
-    </section>
-
-    <section class="wrap section" id="education" aria-labelledby="education-title">
-      <header class="section-head reveal">
-        <div><p class="kicker">04 — Education</p><h2 id="education-title">From mathematics to machines that act</h2></div>
-        <p>Applied mathematics, then artificial intelligence, now embodied intelligence.</p>
-      </header>
-      <ol class="timeline">
-        <li class="stop reveal">
-          <span class="stop-years">2019 — 2023</span>
-          <span class="stop-code">SYSU</span>
-          <h3>Sun Yat-sen University</h3>
-          <p>B.Sc. in Mathematics and Applied Mathematics</p>
-        </li>
-        <li class="stop reveal">
-          <span class="stop-years">2023 — 2025</span>
-          <span class="stop-code">HKU</span>
-          <h3>The University of Hong Kong</h3>
-          <p>Master’s in Artificial Intelligence</p>
-        </li>
-        <li class="stop is-now reveal">
-          <span class="stop-years">2025 — Present</span>
-          <span class="stop-code">HITSZ</span>
-          <h3>Harbin Institute of Technology, Shenzhen <span class="now-pill">Now</span></h3>
-          <p>Ph.D. in Computer Science</p>
-        </li>
-      </ol>
-    </section>
-  </main>
-
-  <footer class="closing">
-    <div class="wrap">
-      <div class="closing-grid">
-        <div>
-          <p class="kicker">Contact</p>
-          <h2>Happy to talk about world models, robots, or open roads — <a href="mailto:zhanxch@foxmail.com">zhanxch@foxmail.com</a></h2>
+          <!-- Dental plaque -->
+          <article class="item card" id="plaque" data-cat="earlier" aria-labelledby="plaque-title">
+            <div class="thumb">
+              <svg viewBox="0 0 200 124" role="img" aria-label="Schematic: a tooth crown with contour lines and highlighted plaque regions from a 3D intraoral scan">
+                <g transform="translate(4.5 -24) scale(.48)">
+                  <path class="t-ink" vector-effect="non-scaling-stroke" d="M128 92c18-22 46-22 72-10 26-12 54-12 72 10 22 28 14 74-4 104-12 20-16 48-26 66-8 14-20 8-22-6-4-24-8-44-20-44s-16 20-20 44c-2 14-14 20-22 6-10-18-14-46-26-66-18-30-26-76-4-104Z"/>
+                  <path class="t-soft t-dot" vector-effect="non-scaling-stroke" d="M144 104c14-14 36-14 56-4 20-10 42-10 56 4 14 18 10 48-2 68"/>
+                  <path class="t-soft t-dot" vector-effect="non-scaling-stroke" d="M160 118c12-8 26-8 40-2 14-6 28-6 40 2 8 12 6 30-2 44"/>
+                  <g class="t-warn-fill"><circle cx="152" cy="168" r="7" opacity=".9"/><circle cx="166" cy="180" r="5" opacity=".7"/><circle cx="146" cy="186" r="4.5" opacity=".55"/><circle cx="158" cy="196" r="6" opacity=".8"/><circle cx="244" cy="160" r="5" opacity=".7"/><circle cx="254" cy="174" r="7" opacity=".9"/><circle cx="238" cy="180" r="4.5" opacity=".5"/><circle cx="206" cy="128" r="4.5" opacity=".45"/></g>
+                </g>
+                <path class="t-rule" d="M56 114h88M56 110v8M144 110v8"/>
+              </svg>
+            </div>
+            <div class="item-body">
+              <p class="eyebrow">Earlier · applied deep learning</p>
+              <h3 id="plaque-title"><a href="https://hub.hku.hk/handle/10722/359253">Deep Learning for Automated Visualization and Measurement of Dental Plaque Using 3D Intraoral Scanning—A Cross-Sectional Study</a></h3>
+              <p class="authors">Jonathan Hok Kan Yeung, <span class="me">Xiangcheng Zhan</span>, Tingting Lin, Liangqiong Qu, Melissa Fok, Ke Deng</p>
+              <p class="summary"><cite>Journal of Clinical Periodontology</cite>, 52 (Supplement 28). Applying deep learning to 3D intraoral scans to visualize and measure dental plaque automatically.</p>
+              <p class="item-row"><span class="venue">J. Clin. Periodontol. 2025</span><span class="pill pill-quiet">Conference contribution</span><a class="pill" href="https://hub.hku.hk/handle/10722/359253">Record</a><a class="pill" href="https://doi.org/10.1111/jcpe.14158">DOI</a></p>
+            </div>
+          </article>
         </div>
-        <img class="closing-sig" src="assets/signature.png" alt="" width="1254" height="1254" loading="lazy">
-      </div>
-      <div class="closing-bar">
-        <span>© 2026 Xiangcheng Zhan · Shenzhen</span>
-        <nav aria-label="Footer"><a href="https://github.com/zhanxch">GitHub</a><a href="mailto:zhanxch@foxmail.com">Email</a><a href="#about">Back to top ↑</a></nav>
-      </div>
-    </div>
-  </footer>
+        <p class="note">Thumbnails are schematic sketches, not figures from the papers.</p>
+      </section>
+
+      <!-- ── Projects ── -->
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 class="sec-title" id="projects-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20.5 7.5v9L12 21.2 3.5 16.5v-9Z"/><path d="M3.8 7.6 12 12.2l8.2-4.6M12 12.2v8.8"/></svg>Projects</h2>
+        <h3 class="sub-title">Research &amp; Open Source</h3>
+        <div class="project-list">
+          <!-- RoboUse-RSI -->
+          <article class="item card" id="robouse" aria-labelledby="robouse-title">
+            <div class="thumb">
+              <svg viewBox="0 0 200 124" role="img" aria-label="Schematic: eight RSI methods and five robotics benchmarks connect to a configurable harness in which a robot-use agent is surrounded by four interchangeable components">
+                <g class="t-box"><rect x="12" y="14" width="24" height="7" rx="2"/><rect x="12" y="27" width="24" height="7" rx="2"/><rect x="12" y="40" width="24" height="7" rx="2"/><rect x="12" y="53" width="24" height="7" rx="2"/><rect x="12" y="66" width="24" height="7" rx="2"/><rect x="12" y="79" width="24" height="7" rx="2"/><rect x="12" y="92" width="24" height="7" rx="2"/><rect x="12" y="105" width="24" height="7" rx="2"/></g>
+                <path class="t-soft" d="M36 17.5C48 17.5 46 62 56 62M36 30.5C48 30.5 46 62 56 62M36 43.5C48 43.5 46 62 56 62M36 56.5C48 56.5 46 62 56 62M36 69.5C48 69.5 46 62 56 62M36 82.5C48 82.5 46 62 56 62M36 95.5C48 95.5 46 62 56 62M36 108.5C48 108.5 46 62 56 62"/>
+                <rect class="t-rule t-dash" x="56" y="10" width="88" height="104" rx="10"/>
+                <path class="t-ink" d="M100 50V36M100 74v14M88 62h-6M112 62h6"/>
+                <rect class="t-box" x="84" y="24" width="32" height="12" rx="3"/><rect class="t-box" x="84" y="88" width="32" height="12" rx="3"/>
+                <rect class="t-box" x="62" y="56" width="20" height="12" rx="3"/><rect class="t-box" x="118" y="56" width="20" height="12" rx="3"/>
+                <circle class="t-acc-fill" cx="100" cy="62" r="12"/><circle class="t-paper" cx="100" cy="62" r="3"/>
+                <path class="t-soft" d="M144 62C154 62 152 26 164 26M144 62C154 62 152 44 164 44M144 62H164M144 62C154 62 152 80 164 80M144 62C154 62 152 98 164 98"/>
+                <g class="t-acc-box"><rect x="164" y="21" width="24" height="10" rx="2"/><rect x="164" y="39" width="24" height="10" rx="2"/><rect x="164" y="57" width="24" height="10" rx="2"/><rect x="164" y="75" width="24" height="10" rx="2"/><rect x="164" y="93" width="24" height="10" rx="2"/></g>
+              </svg>
+            </div>
+            <div class="item-body">
+              <p class="eyebrow"><span class="live" aria-hidden="true"></span>Open source · Apache 2.0</p>
+              <h3 id="robouse-title"><a href="https://github.com/DeePhys/RoboUse-RSI">RoboUse-RSI</a></h3>
+              <p class="summary">Composable open-source infrastructure for embodied recursive self-improvement. Provides a configurable harness integrating a robot-use agent with four interchangeable components—context, execution, evaluation, and learning—supporting 8 embodied RSI methods and 5 robotics benchmarks for controlled, matched-budget comparisons.</p>
+              <p class="item-row"><span class="venue">Infrastructure</span><a class="pill" href="https://github.com/DeePhys/RoboUse-RSI">GitHub</a><a class="pill" href="https://deephys.github.io/RoboUse-RSI-Website/">Project Page</a></p>
+            </div>
+          </article>
+
+          <!-- SimpleRUA -->
+          <article class="item card" id="simplerua" aria-labelledby="simplerua-title">
+            <div class="thumb">
+              <svg viewBox="0 0 200 124" role="img" aria-label="Schematic: a reasoning VLM calls a dual-arm robot through a verifiable robot-use interface of eight MCP tools, with vision, action, and state checks on the boundary">
+                <rect class="t-box" x="10" y="44" width="42" height="36" rx="6"/><path class="t-soft" d="M18 56h26M18 63h20M18 70h24"/>
+                <path class="t-ink" d="M52 55h26"/><path class="t-ink" d="m75 52 3 3-3 3"/>
+                <path class="t-acc t-dashline" d="M78 69H54"/><path class="t-acc" d="m57 66-3 3 3 3"/>
+                <path class="t-rule t-dash" d="M84 10v104"/>
+                <g class="t-port"><circle cx="84" cy="20" r="2.4"/><circle cx="84" cy="32" r="2.4"/><circle cx="84" cy="44" r="2.4"/><circle cx="84" cy="56" r="2.4"/><circle cx="84" cy="68" r="2.4"/><circle cx="84" cy="80" r="2.4"/><circle cx="84" cy="92" r="2.4"/><circle cx="84" cy="104" r="2.4"/></g>
+                <g class="t-gate"><rect x="94" y="27" width="30" height="13" rx="6.5"/><rect x="94" y="55.5" width="30" height="13" rx="6.5"/><rect x="94" y="84" width="30" height="13" rx="6.5"/></g>
+                <path class="t-acc" d="m99.5 33.5 2.5 2.5 5-5M99.5 62l2.5 2.5 5-5M99.5 90.5l2.5 2.5 5-5"/>
+                <path class="t-soft" d="M110 33.5h9M110 62h9M110 90.5h9"/>
+                <path class="t-soft" d="M124 33.5h6v57h-6M130 62h10"/>
+                <rect class="t-box" x="148" y="100" width="42" height="8" rx="2"/>
+                <rect class="t-box" x="161" y="64" width="16" height="36" rx="3"/>
+                <rect class="t-box" x="162" y="48" width="14" height="11" rx="3"/><circle class="t-fill" cx="169" cy="53.5" r="2.2"/>
+                <path class="t-ink" d="M161 70 146 84 142 66M177 70l15 14 4-18"/>
+                <path class="t-ink" d="M139 66h6M139 66v-4M145 66v-4M193 66h6M193 66v-4M199 66v-4"/>
+              </svg>
+            </div>
+            <div class="item-body">
+              <p class="eyebrow">Research · Verifiable Robot-Use Interface (RUI)</p>
+              <h3 id="simplerua-title"><a href="https://github.com/zhanxch/RUI">SimpleRUA</a></h3>
+              <p class="summary">A zero-training, RGB-only, ground-truth-free, task-agnostic dual-arm manipulation agent pairing a general-purpose reasoning VLM with a verifiable Robot-Use Interface (RUI) over an 8-tool MCP boundary. Instantiates Vision, Action, and State verification systems so physical discrepancies are pre-checked or immediately falsified within a single turn rather than compounding across horizons.</p>
+              <p class="item-row"><span class="venue">Evaluation</span><a class="pill" href="https://github.com/zhanxch/RUI">GitHub</a></p>
+            </div>
+          </article>
+
+          <!-- RoboExperience -->
+          <article class="item card" id="roboexperience" aria-labelledby="robox-title">
+            <div class="thumb">
+              <svg viewBox="0 0 200 124" role="img" aria-label="Schematic: experience accumulated across episodes is kept, distilled, or forgotten before anything reaches the context for the current step">
+                <g class="t-box"><rect x="12" y="24" width="9" height="9" rx="2"/><rect x="36" y="24" width="9" height="9" rx="2"/><rect x="48" y="24" width="9" height="9" rx="2"/><rect x="24" y="36" width="9" height="9" rx="2"/><rect x="36" y="36" width="9" height="9" rx="2"/><rect x="12" y="48" width="9" height="9" rx="2"/><rect x="24" y="48" width="9" height="9" rx="2"/><rect x="48" y="48" width="9" height="9" rx="2"/><rect x="36" y="60" width="9" height="9" rx="2"/><rect x="12" y="72" width="9" height="9" rx="2"/><rect x="48" y="72" width="9" height="9" rx="2"/><rect x="24" y="84" width="9" height="9" rx="2"/><rect x="36" y="84" width="9" height="9" rx="2"/></g>
+                <g class="t-acc-fill"><rect x="24" y="24" width="9" height="9" rx="2"/><rect x="48" y="36" width="9" height="9" rx="2"/><rect x="36" y="48" width="9" height="9" rx="2"/><rect x="24" y="60" width="9" height="9" rx="2"/><rect x="24" y="72" width="9" height="9" rx="2"/><rect x="48" y="84" width="9" height="9" rx="2"/></g>
+                <g class="t-warn-fill"><rect x="12" y="36" width="9" height="9" rx="2"/><rect x="12" y="60" width="9" height="9" rx="2"/><rect x="48" y="60" width="9" height="9" rx="2"/><rect x="36" y="72" width="9" height="9" rx="2"/><rect x="12" y="84" width="9" height="9" rx="2"/></g>
+                <path class="t-ink" d="M62 58h16"/><path class="t-ink" d="m75 55 3 3-3 3"/>
+                <rect class="t-box t-strong" x="82" y="30" width="42" height="56" rx="6"/>
+                <path class="t-ink" d="M92 44h22M92 56h22"/><path class="t-soft" d="M92 68h22"/><path class="t-soft" d="M90 74l26-12" opacity=".7"/>
+                <path class="t-acc" d="M124 58h16"/><path class="t-acc" d="m137 55 3 3-3 3"/>
+                <rect class="t-box" x="144" y="40" width="44" height="36" rx="6"/><path class="t-soft" d="M152 52h28M152 60h20M152 68h24"/>
+                <path class="t-rule" d="M12 108h112M12 105v6M124 105v6"/>
+                <path class="t-acc" d="M144 108h44M144 105v6M188 105v6"/>
+              </svg>
+            </div>
+            <div class="item-body">
+              <p class="eyebrow">Research prototype</p>
+              <h3 id="robox-title"><a href="https://github.com/zhanxch/RoboExperience">RoboExperience</a></h3>
+              <p class="summary">Physical experience is expensive to collect and tied to a specific body, scene, and moment, making both forgetting and misplaced recall costly. Experience management governs that lifecycle across a deployment, curating past successes and failures upstream of per-step context budgeting.</p>
+              <p class="item-row"><span class="venue">Learning</span><a class="pill" href="https://github.com/zhanxch/RoboExperience">GitHub</a><a class="pill" href="https://github.com/zhanxch/RoboExperience/blob/main/docs/essay.md">Essay</a></p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="sub-title">Software</h3>
+        <div class="software">
+          <article class="tool card" id="studio" aria-labelledby="studio-title">
+            <p class="eyebrow">Application · in development</p>
+            <h4 id="studio-title"><a href="https://github.com/zhanxch/visual-RSI-studio">visual RSI studio</a></h4>
+            <p>A complete studio for embodied agents, in the spirit of Antigravity: watch control and cameras live, compare improvement rounds on the Agent RSI Board, register simulators, and keep every run’s data together.</p>
+            <p class="item-row"><a class="pill" href="https://github.com/zhanxch/visual-RSI-studio">GitHub</a><a class="pill" href="https://github.com/zhanxch/visual-RSI-studio/blob/main/docs/essay.md">Why a studio</a></p>
+          </article>
+          <article class="tool card" id="dsh-robotics" aria-labelledby="dshr-title">
+            <p class="eyebrow">Plugin</p>
+            <h4 id="dshr-title"><a href="https://github.com/zhanxch/dsh-robotics">dsh-robotics</a></h4>
+            <p>Brings Google DeepMind’s Antigravity Robotics workflows to DeepSeek Harness: a live MuJoCo Studio beside the conversation, with simulation snapshots attached to the next message.</p>
+            <p class="item-row"><a class="pill" href="https://github.com/zhanxch/dsh-robotics">GitHub</a></p>
+          </article>
+          <article class="tool card" id="dsh-linux" aria-labelledby="dshl-title">
+            <p class="eyebrow">Desktop build</p>
+            <h4 id="dshl-title"><a href="https://github.com/zhanxch/dsh-linux">dsh-linux</a></h4>
+            <p>Community Linux desktop builds of DeepSeek Harness, keeping its conversation interface, modes, plugins, and bundled runtime.</p>
+            <p class="item-row"><a class="pill" href="https://github.com/zhanxch/dsh-linux">GitHub</a><a class="pill" href="https://github.com/zhanxch/dsh-linux/releases">Downloads</a></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ── Education ── -->
+      <section id="education" aria-labelledby="education-title">
+        <h2 class="sec-title" id="education-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 2 9l10 5 10-5-10-5Z"/><path d="M6 11.2v4.3c0 1.7 2.7 3.5 6 3.5s6-1.8 6-3.5v-4.3M21 9.5v5"/></svg>Education</h2>
+        <ol class="edu">
+          <li>
+            <span class="badge badge-now" aria-hidden="true">HITSZ</span>
+            <div><h3>Harbin Institute of Technology, Shenzhen</h3><p>Ph.D. in Computer Science</p></div>
+            <span class="years">2025 – Present</span>
+          </li>
+          <li>
+            <span class="badge" aria-hidden="true">HKU</span>
+            <div><h3>The University of Hong Kong</h3><p>Master’s in Artificial Intelligence</p></div>
+            <span class="years">2023 – 2025</span>
+          </li>
+          <li>
+            <span class="badge" aria-hidden="true">SYSU</span>
+            <div><h3>Sun Yat-sen University</h3><p>B.Sc. in Mathematics and Applied Mathematics</p></div>
+            <span class="years">2019 – 2023</span>
+          </li>
+        </ol>
+      </section>
+
+      <footer class="foot">
+        <p>© 2026 Xiangcheng Zhan · Shenzhen</p>
+        <a href="#main">Back to top ↑</a>
+      </footer>
+    </main>
+  </div>
 </body>
 </html>
